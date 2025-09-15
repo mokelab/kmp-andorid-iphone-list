@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "iPhoneList"
 include(":app")
+include(":shared")
