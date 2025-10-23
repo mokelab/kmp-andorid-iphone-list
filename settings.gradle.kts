@@ -1,3 +1,5 @@
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
 pluginManagement {
     repositories {
         google {
@@ -23,3 +25,4 @@ rootProject.name = "iPhoneList"
 include(":app")
 include(":shared")
 include(":core:model")
+include(":core:network")
